@@ -1,0 +1,3 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <Geometry x:Key="LunaMark">M 87,14 A 45,45 0 1 0 87,86 A 36,36 0 0 1 87,14 Z</Geometry>
+</ResourceDictionary>

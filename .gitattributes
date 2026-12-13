@@ -1,0 +1,12 @@
+* text=auto
+*.cmd text eol=crlf
+deps/** -text
+src/*.lua -text
+src/*.txt -text
+src/*.yaml -text
+src/*.tsv -text
+*.ico binary
+*.png binary
+*.dll binary
+*.gram binary
+*.ocd2 binary

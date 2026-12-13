@@ -1,0 +1,5 @@
+# Only the test window consumes these native readings. Do not show long
+# pronunciation comments in the exported Weasel candidate strip.
+patch:
+  translator/spelling_hints: 80
+  translator/always_show_comments: true

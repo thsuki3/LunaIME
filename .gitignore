@@ -1,0 +1,33 @@
+# Only ignore build output at the project root. deps/dist/lib/rime.dll is an input.
+/dist/
+/dist-v*/
+/src/obj/
+/src/bin/
+.vs/
+__pycache__/
+*.pyc
+*.zip
+*.7z
+*.lnk
+*.user
+*.log
+*.userdb/
+*.userdb.*
+*.user.yaml
+installation.yaml
+.env
+.env.*
+*.pfx
+*.key
+# Test snapshots in the root. Publish selected captures from docs/.
+/*.png
+/TEST*.txt
+/*-TEST*.tsv
+/SHA256SUMS.txt
+
+/deps/
+/src/school*.tsv
+/src/poetry.tsv
+/src/idioms.tsv
+/src/couplets.tsv
+/src/classics.txt
