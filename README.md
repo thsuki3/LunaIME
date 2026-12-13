@@ -31,7 +31,8 @@
 （设置）
 <img width="558" height="325" alt="image" src="https://github.com/user-attachments/assets/6692481d-6b74-4067-8f8e-1ceca3a56da1" />
 （键盘布局）
-<details>
+
+</details>
 
 ## 安装与使用
 
