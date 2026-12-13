@@ -1,0 +1,4 @@
+profile/** -text
+licenses/** -text
+*.tsv -text
+*.sha256 -text

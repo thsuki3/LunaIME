@@ -1,0 +1,9 @@
+/src/obj/
+/tools/
+/out/
+/release/
+/Luna-Offline.wsb
+/payload-delete.nsh
+*.userdb/
+*.userdb.*
+*.log

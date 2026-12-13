@@ -1,0 +1,14 @@
+# Luna exact preferences, tab separated: phrase / full pinyin / priority
+假如	jiaru	100
+里	li	100
+补全	buquan	100
+挺	tin	100
+斌	bin	100
+民	min	100
+品	pin	100
+拼	pin	99
+亲	qin	100
+因	yin	100
+新	xin	100
+心	xin	99
+信	xin	98

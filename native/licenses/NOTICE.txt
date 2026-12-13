@@ -1,0 +1,39 @@
+Luna 1.0 Beta 3 · Windows x64 · 本地测试构建
+
+本包集成了 Weasel 官方安装程序，用户已有兼容版本时会复用。各组件遵循各自许可证。本地测试完成后，公开再分发前仍须确认完整的对应源码、数据授权和署名义务。
+
+RIME Developers · Weasel 0.17.4（GPLv3）
+https://github.com/rime/weasel/tree/0.17.4
+https://github.com/rime/weasel/releases/download/0.17.4/weasel-0.17.4.0-installer.exe
+
+RIME Developers · librime 和插件（随 Weasel 提供）
+https://github.com/rime/librime
+https://github.com/hchunhui/librime-lua
+https://github.com/lotem/librime-octagram
+https://github.com/rime/librime-predict
+
+Gong Chen、Android Pinyin IME 贡献者 · rime-pinyin-simp，修改了方案标识、拼写规则、候选处理和词汇
+https://github.com/rime/rime-pinyin-simp
+Gong Chen、Patrick · rime-prelude
+https://github.com/rime/rime-prelude
+BYVoid 和 OpenCC 贡献者 · 简繁转换
+https://github.com/BYVoid/OpenCC
+佛振 lotem · 八股文语法数据
+https://github.com/lotem/rime-octagram-data/tree/hans
+iDvel 及社区贡献者 · 雾凇拼音，筛选合并基础词条
+https://github.com/iDvel/rime-ice
+chinese-poetry 贡献者 · 诗词
+https://github.com/chinese-poetry/chinese-poetry
+pwxcoo 及贡献者 · chinese-xinhua 成语数据
+https://github.com/pwxcoo/chinese-xinhua
+安装包使用 NSIS 3.11 构建
+https://nsis.sourceforge.io/
+
+Beta 2 词库更新
+Airyland · china-area-data（MIT），筛选区划地名并补充注音，见 china-area-data-LICENSE
+https://github.com/airyland/china-area-data
+iDvel 及贡献者 · rime-ice 扩展词库（GPLv3），选取部分现代词汇与地标，去重并调整权重，见 rime-ice-LICENSE
+https://github.com/iDvel/rime-ice/blob/main/cn_dicts/ext.dict.yaml
+
+Beta 3 词库更新
+从上述雾凇拼音 ext.dict.yaml 同一快照中继续筛选日常会话、办公、学习、出行、生活、健康与文体词汇。新增 Luna 手工短语，按词面去重，保留前版词序及权重。
