@@ -14,18 +14,25 @@
   &nbsp; · &nbsp;
   <a href="https://github.com/thsuki3/LunaIME/releases/tag/v1.0.0-beta.3">更新说明与校验值</a>
 </p>
-##产品的定位与简介：
+
+## 产品的定位与简介：
 目的是代替微软自带的拼音，加入了很多更符合中国宝宝体质的词库，以及一些自动更正的功能
 所有数据都只会留在你的电脑里
 轻量运行，后台专用内存实测约 27 MB，支持本地离线输入，无需额外安装 .NET 运行环境。
 测试环境为 Windows x64，Luna 1.0 Beta 3，实际占用随使用情况变化
 能满足你对轻量，简洁，离线，隐私，以及##自定义 的需求
+
+<details>
+<summary>使用实例</summary>
+  
 <img width="363" height="73" alt="image" src="https://github.com/user-attachments/assets/680d1d51-4b8c-426e-b7bb-3c85535c8d46" />
 （使用时）
 <img width="628" height="425" alt="image" src="https://github.com/user-attachments/assets/33def2a0-ccbe-439e-befc-aa010416593b" />
 （设置）
 <img width="558" height="325" alt="image" src="https://github.com/user-attachments/assets/6692481d-6b74-4067-8f8e-1ceca3a56da1" />
 （键盘布局）
+<details>
+
 ## 安装与使用
 
 请从本仓库的 [Releases](https://github.com/thsuki3/LunaIME/releases) 下载安装包
@@ -90,7 +97,7 @@ Luna 的第一行候选词，背后有许多人写过的代码、标过的读音
 
 第三方代码、词库和模型各自遵循原项目的许可。详见[第三方来源说明](https://github.com/thsuki3/LunaIME/blob/main/native/licenses/NOTICE.txt)和[许可文件与作者名单](https://github.com/thsuki3/LunaIME/tree/main/native/licenses)。
 
-##开源协议
+## 开源协议
 
 Luna 采用 GNU General Public License v3.0 开源协议。
 
